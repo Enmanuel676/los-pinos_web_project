@@ -15,6 +15,7 @@
     <!-- Stylesheet -->
     <link rel="stylesheet" href="styles/home.css">
     <link rel="stylesheet" href="styles/popup.css">
+    <link rel="stylesheet" href="styles/whatsapp.css">
 </head>
 <body id="home">
     <!-- Navbar -->
@@ -32,7 +33,7 @@
             <a href="#contact">Contacto</a>
         </nav>
         <!-- <a href="https://wa.me/18133780196" class="btn btn-outline-primary nav-btn badge">Reservar</a> -->
-        
+
         <!-- Mobile Menu Toggle -->
         <div class="menu-toggle">
             <i class='bx bx-menu'></i>
@@ -55,7 +56,7 @@
                     Un paraíso donde el tiempo se detiene.
                 </p>
                 <div class="hero-actions">
-                    
+
                     <a href="https://wa.me/18133780196" target="_blank" class="btn btn-primary btn-glow badge badge__whatsapp"><i class='bx bxl-whatsapp'></i> Reservar por WhatsApp</a>
                     <a href="./src/offers/offers.html"class="btn btn-outline-light badge badge__products">Productos y Ofertas</a>
                     <a href="./src/gallery/gallery.html" class="btn btn-outline-light badge badge__gallery">Ver Fotos</a>
@@ -101,7 +102,7 @@
                     <p class="feature-text">Desde comida criolla como arroz con gris y cerdo asado;  hasta 🍕, espagueti🍝, hamburguesas🍔 y mucho más‼️. Contamos con bebidas como cerveza🍺, refrescos, jugos naturales y  demas degustaciones🍹</p>
                 </div>
 
-                
+
                 <!-- Feature 2 -->
                 <div class="feature-card reveal reveal-delay-1">
                     <div class="feature-icon"><i class='bx bx-spa'></i></div>
@@ -109,8 +110,8 @@
                     <p class="feature-text">Zona de entretenimiento, diseñada para el disfrute en familia</p>
                 </div>
 
-                
-               
+
+
                 <!-- Feature 3 -->
                 <div class="feature-card reveal reveal-delay-2">
                     <div class="feature-icon"><i class='bx bx-leaf'></i></div>
@@ -127,14 +128,14 @@
                     <h2 class="cta__title" >¿Listo para desconectar?</h2>
                     <p>Nuestras cabañas tienen capacidad limitada y estarán disponibles pronto.<br>Asegura tu lugar en este oasis!!</p>
                     <div class="cta-actions">
-                        <a href="https://wa.me/18133780196" target="_blank"class="btn btn-primary btn-glow badge badge__whatsapp">Contactar por WhatsApp</a>
+
                         <a href="./src/offers/offers.html" class="btn btn-outline-light badge badge__products-about">Ver Nuestra Cocina</a>
                     </div>
                      <iframe class="location" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2255.0166419192456!2d-76.6112875!3d20.8549681!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8ed20d9a2b6e2b93%3A0xcfa13dd2996aa5c0!2sMotel%20Los%20Pinos!5e1!3m2!1ses-419!2sus!4v1781714955998!5m2!1ses-419!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
                 </div>
-                
+
             </div>
-           
+
         </section>
     </main>
 
@@ -148,7 +149,7 @@
                 </div>
                 <p class="footer-desc">Resort & Camping de naturaleza. Donde el disfrute del cliente es nuestra prioridad!.</p>
             </div>
-            
+
             <div class="footer-links">
                 <h4 class="footer-heading">NAVEGACIÓN</h4>
                 <ul>
@@ -158,7 +159,7 @@
                     <li><a href="#contact">Contacto</a></li>
                 </ul>
             </div>
-            
+
             <div class="footer-contact">
                 <h4 class="footer-heading">CONTACTO</h4>
                 <ul><li><i class='bx bx-phone'></i> +53 50955934</li>
@@ -168,13 +169,13 @@
                 </ul>
             </div>
         </div>
-        
+
         <div class="container footer-bottom">
             <p>&copy; 2026 LOS PINOS RESORT & CAMPING &mdash; TODOS LOS DERECHOS RESERVADOS</p>
             <p class="coordinates">LAT: 20.855303165706022&deg; N / LON: -76.61119233080339&deg; W</p>
         </div>
-    </footer> 
-    
+    </footer>
+
     <!-- Mobile Popup Menu -->
     <div class="popup hidden" id="mobile-menu">
         <div class="popup__container">
@@ -186,6 +187,38 @@
                 <a class="popup__btn-reservar" target="_blank" href="https://wa.me/18133780196">Reservar</a>
             </div>
         </div>
+    </div>
+
+    <!-- Widget flotante de WhatsApp -->
+    <div class="wa-widget" id="wa-widget">
+        <div class="wa-widget__panel" id="wa-panel" aria-hidden="true">
+            <span class="wa-widget__title">¿Hablamos?</span>
+            <p class="wa-widget__subtitle">Escríbenos por WhatsApp y te respondemos enseguida.</p>
+
+            <a class="wa-widget__contact" href="https://wa.me/5350955934" target="_blank" rel="noopener">
+                <span class="wa-widget__avatar"><i class='bx bxl-whatsapp' aria-hidden="true"></i></span>
+                <span class="wa-widget__info">
+                    <span class="wa-widget__name">Cuba</span>
+                    <span class="wa-widget__phone">+53 5095 5934</span>
+                </span>
+                <i class='bx bx-chevron-right wa-widget__arrow' aria-hidden="true"></i>
+            </a>
+
+            <a class="wa-widget__contact" href="https://wa.me/18133780196" target="_blank" rel="noopener">
+                <span class="wa-widget__avatar"><i class='bx bxl-whatsapp' aria-hidden="true"></i></span>
+                <span class="wa-widget__info">
+                    <span class="wa-widget__name">Estados Unidos</span>
+                    <span class="wa-widget__phone">+1 (813) 378-0196</span>
+                </span>
+                <i class='bx bx-chevron-right wa-widget__arrow' aria-hidden="true"></i>
+            </a>
+        </div>
+
+        <button class="wa-widget__btn" id="wa-btn" type="button" aria-expanded="false" aria-controls="wa-panel" aria-label="Contactar por WhatsApp">
+            <span class="wa-widget__pulse"></span>
+            <i class='bx bxl-whatsapp wa-widget__icon wa-widget__icon--wa' aria-hidden="true"></i>
+            <i class='bx bx-x wa-widget__icon wa-widget__icon--close' aria-hidden="true"></i>
+        </button>
     </div>
     <script type="module"  src="./scripts/main.js"></script>
 </body>

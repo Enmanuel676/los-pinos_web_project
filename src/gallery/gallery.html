@@ -16,6 +16,7 @@
     <!-- Link to gallery specific styles -->
     <link rel="stylesheet" href="../../styles/gallery.css">
     <link rel="stylesheet" href="../../styles/popup.css">
+    <link rel="stylesheet" href="../../styles/whatsapp.css">
 </head>
 <body id="gallery" class="gallery-body">
     <!-- Navbar -->
@@ -175,6 +176,38 @@
                 <a class="popup__btn-reservar" href="https://wa.me/18133780196" target="_blank">Reservar</a>
             </div>
         </div>
+    </div>
+
+    <!-- Widget flotante de WhatsApp -->
+    <div class="wa-widget" id="wa-widget">
+        <div class="wa-widget__panel" id="wa-panel" aria-hidden="true">
+            <span class="wa-widget__title">¿Hablamos?</span>
+            <p class="wa-widget__subtitle">Escríbenos por WhatsApp y te respondemos enseguida.</p>
+
+            <a class="wa-widget__contact" href="https://wa.me/5350955934" target="_blank" rel="noopener">
+                <span class="wa-widget__avatar"><i class='bx bxl-whatsapp' aria-hidden="true"></i></span>
+                <span class="wa-widget__info">
+                    <span class="wa-widget__name">Cuba</span>
+                    <span class="wa-widget__phone">+53 5095 5934</span>
+                </span>
+                <i class='bx bx-chevron-right wa-widget__arrow' aria-hidden="true"></i>
+            </a>
+
+            <a class="wa-widget__contact" href="https://wa.me/18133780196" target="_blank" rel="noopener">
+                <span class="wa-widget__avatar"><i class='bx bxl-whatsapp' aria-hidden="true"></i></span>
+                <span class="wa-widget__info">
+                    <span class="wa-widget__name">Estados Unidos</span>
+                    <span class="wa-widget__phone">+1 (813) 378-0196</span>
+                </span>
+                <i class='bx bx-chevron-right wa-widget__arrow' aria-hidden="true"></i>
+            </a>
+        </div>
+
+        <button class="wa-widget__btn" id="wa-btn" type="button" aria-expanded="false" aria-controls="wa-panel" aria-label="Contactar por WhatsApp">
+            <span class="wa-widget__pulse"></span>
+            <i class='bx bxl-whatsapp wa-widget__icon wa-widget__icon--wa' aria-hidden="true"></i>
+            <i class='bx bx-x wa-widget__icon wa-widget__icon--close' aria-hidden="true"></i>
+        </button>
     </div>
     <script type="module" src="../../scripts/main.js"></script>
 </body>

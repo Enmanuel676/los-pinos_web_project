@@ -5,19 +5,24 @@
  * e instanciar únicamente las clases necesarias para esa vista.
  *
  * Clases disponibles:
- *  · MobileMenu  → menú hamburguesa (común a todas las páginas)
- *  · Gallery     → lightbox de imágenes (solo en gallery.html)
- *  · OffersPage  → carrusel + modal de ingredientes (solo en offers.html)
+ *  · MobileMenu     → menú hamburguesa (común a todas las páginas)
+ *  · WhatsAppWidget → botón flotante de WhatsApp (común a todas las páginas)
+ *  · Gallery        → lightbox de imágenes (solo en gallery.html)
+ *  · OffersPage     → carrusel + modal de ingredientes (solo en offers.html)
  */
 
-import { MobileMenu } from "./src/MobileMenu.js";
-import { Gallery }    from "./src/Gallery.js";
-import { OffersPage } from "./src/OffersPage.js";
+import { MobileMenu }     from "./src/MobileMenu.js";
+import { WhatsAppWidget } from "./src/WhatsAppWidget.js";
+import { Gallery }        from "./src/Gallery.js";
+import { OffersPage }     from "./src/OffersPage.js";
 
 document.addEventListener("DOMContentLoaded", () => {
 
     // ── Menú móvil: presente en todas las páginas ─────────────────────────
     new MobileMenu().init();
+
+    // ── Botón flotante de WhatsApp: presente en todas las páginas ─────────
+    new WhatsAppWidget().init();
 
     // ── Scroll Reveal Animations ──────────────────────────────────────────
     const observerOptions = {
