@@ -1,0 +1,9 @@
+{
+    "$schema": "https://openapi.vercel.sh/vercel.json",
+    "outputDirectory": "client/dist",
+    "rewrites": [
+        { "source": "/:page(home|offers|gallery)", "destination": "/index.html" },
+        { "source": "/src/offers/offers.html", "destination": "/index.html" },
+        { "source": "/src/gallery/gallery.html", "destination": "/index.html" }
+    ]
+}

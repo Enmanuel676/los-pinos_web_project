@@ -37,3 +37,6 @@ Thumbs.db
 
 # Vite build output
 client/dist/
+
+# Local checkout of the standalone LiquidGlass repository
+/client/src/components/liquid-glass_component/

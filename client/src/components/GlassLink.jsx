@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { LiquidGlass } from "./liquid-glass_component/LiquidGlass";
+import { LiquidGlass } from "./LiquidGlass";
 
 export default function GlassLink({ to, className = "", children }) {
     return (

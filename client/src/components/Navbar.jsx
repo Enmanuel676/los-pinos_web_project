@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import Logo from "./Logo";
-import { LiquidGlass } from "./liquid-glass_component/LiquidGlass";
+import { LiquidGlass } from "./LiquidGlass";
 
 const navigation = [
     { to: "/", label: "Inicio" },
