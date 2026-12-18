@@ -12,7 +12,7 @@
     --transition-smooth: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
 }
 
-body {
+.gallery-body {
     background-color: var(--gallery-bg-3); /* Use base dark background */
     color: var(--gallery-text);
     margin: 0;
@@ -157,7 +157,7 @@ body {
     backdrop-filter: blur(30px ) saturate(180%);
 }
 
-.modal-content {
+.image-modal .modal-content {
     position: relative;
     display: flex;
     flex-direction: column;
@@ -180,7 +180,7 @@ body {
     }
 }
 
-.modal-content img {
+.image-modal .modal-content img {
     max-width: 100%;
     max-height: 75vh;
     border-radius: 12px;
@@ -195,7 +195,7 @@ body {
     padding: 0.5rem 1rem;
 }
 
-.close-modal {
+.image-modal .close-modal {
     position: fixed;
     top: 20px;
     right: 30px;
@@ -215,7 +215,7 @@ body {
     backdrop-filter: blur(5px);
 }
 
-.close-modal:hover {
+.image-modal .close-modal:hover {
     background: rgba(255, 255, 255, 0.2);
     transform: rotate(90deg);
 }
@@ -226,9 +226,12 @@ body {
     .gallery-overlay,
     .gallery-overlay i,
     .gallery-overlay span,
-    .modal-content,
-    .close-modal {
+    .image-modal .modal-content,
+    .image-modal .close-modal {
         transition: none;
         animation: none;
     }
 }
+
+.gallery-item { border: 0; background: transparent; }
+.gallery-item:focus-visible .gallery-overlay { opacity: 1; }

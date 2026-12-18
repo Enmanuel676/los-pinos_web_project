@@ -1,133 +1,81 @@
 # Los Pinos — Resort & Camping 🌲
 
-Este es el repositorio del sitio web de Los Pinos Resort & Camping, alojado en **Vercel** bajo el dominio **[lospinoshlg.com](https://lospinoshlg.com)**.
+Sitio web de Los Pinos Resort & Camping, Buenaventura, Holguín, Cuba.
+Sitio oficial [lospinoshlg.com](https://lospinoshlg.com).
 
----
+## Tecnologías
 
-# 🇪🇸 Versión en Español
+- React y React Router para las vistas y sus componentes.
+- Vite para el desarrollo y la compilación.
+- Node.js y Express para el servidor y la API REST.
+- MongoDB y Mongoose para el catálogo gastronómico.
+- CSS convencional organizado por vista y componentes compartidos.
 
-¡Bienvenido al proyecto web de **Los Pinos Resort & Camping**! 🌲
+## Estructura
 
-Esta es la plataforma oficial que desarrollé para **Los Pinos** (Buenaventura, Holguín). El objetivo fue crear una experiencia online tan premium y acogedora como el propio resort.
-
-Puedes ver el proyecto en vivo aquí: 👉 **[lospinoshlg.com](https://lospinoshlg.com)**
-
-### ✨ Lo que hace especial a este proyecto
-- **Diseño Premium y Fluido**: Una interfaz moderna con animaciones suaves y un menú móvil que se siente como una app nativa.
-- **Gastronomía a un clic**: Un menú interactivo donde puedes explorar todos los platos (pizzas, comida criolla, etc.) y ver sus ingredientes en detalle.
-- **Galería Inmersiva**: Un visor de fotos a pantalla completa (*Lightbox*) para que los usuarios se enamoren del lugar antes de ir.
-- **Reservas sin fricción**: Botones estratégicos que conectan directamente con WhatsApp para cerrar reservas al instante.
-- **Ubicación exacta**: Mapa de Google integrado para que nadie se pierda.
-
-### 🛠️ Cómo está construido
-Prioricé el rendimiento y la velocidad, evitando frameworks pesados donde no eran necesarios:
-- **Frontend**: HTML5 semántico, CSS3 moderno (Flexbox, Grid, Variables) y JavaScript puro (ES6+) organizado en clases modulares.
-- **Backend y Despliegue**: Un servidor local ligero con Node.js/Express para el desarrollo, y alojamiento en la nube con Vercel para despliegues automáticos rápidos y seguros.
-
-### 📁 Estructura del Proyecto
 ```text
-Product(Web)/
-│
-├── index.html            # Página de inicio (Home)
-├── package.json          # Configuración de dependencias y scripts de Node.js
-├── styles/               # Hojas de estilo CSS organizadas por módulo
-│   ├── home.css
-│   ├── gallery.css
-│   ├── offers.css
-│   └── popup.css
-│
-├── scripts/              # Archivos JavaScript de lógica de la aplicación
-│   ├── main.js           # Punto de entrada principal (inicializador modular)
-│   └── src/              # Módulos de Javascript específicos
-│       ├── MobileMenu.js # Lógica de menú responsive
-│       ├── Gallery.js    # Lógica de la galería y Lightbox
-│       └── OffersPage.js # Lógica del carrusel de comida y modal de ingredientes
-│
-├── src/                  # Vistas adicionales
-│   ├── gallery/
-│   │   └── gallery.html  # Página de Galería de fotos
-│   └── offers/
-│       └── offers.html   # Página de Menú y Ofertas
-│
-└── server/               # Servidor local Node.js / Express
-    ├── local-server.js   # Archivo principal del servidor Express
-    └── router/           # Enrutamiento de la aplicación
+client/
+├── public/images/       # Imágenes originales
+├── src/
+│   ├── components/      # Navegación, tarjetas, modales, WhatsApp y pie de página
+│   │   └── home/        # Secciones de inicio
+│   ├── hooks/           # Animación al entrar en pantalla
+│   ├── pages/           # Inicio, ofertas y galería
+│   ├── services/        # Cliente de la API
+│   ├── styles/          # CSS global y por vista
+│   ├── App.jsx          # Rutas y estructura común
+│   └── main.jsx         # Entrada de React
+├── index.html
+└── vite.config.mjs
+server/
+├── config/              # Conexión a MongoDB
+├── controllers/         # Lógica de la API
+├── data/                # Catálogo original e importación inicial
+├── models/              # Esquemas de Mongoose
+├── routes/              # Rutas REST
+├── app.js               # Aplicación Express
+└── local-server.js      # Servidor de desarrollo y producción
 ```
 
-### 💻 Pruébalo en local
-Si quieres correr el código en tu máquina, es súper sencillo:
-1. **Instala las dependencias**:
-   ```bash
-   npm install
-   ```
-2. **Levanta el entorno**:
-   ```bash
-   npm run dev
-   ```
-3. **Ábrelo en tu navegador**:
-   [http://localhost:3000](http://localhost:3000)
+## Desarrollo local
 
----
+Requiere Node.js 22.12 o superior.
 
-# 🇬🇧 English Version
-
-Welcome to **Los Pinos Resort & Camping** Web Project! 🌲
-
-This is the official platform I built for **Los Pinos** (Buenaventura, Holguín, Cuba). The goal was to create an online presence just as premium and welcoming as the resort itself.
-
-Check it out live here: 👉 **[lospinoshlg.com](https://lospinoshlg.com)**
-
-### ✨ What makes this project special
-- **Premium & Fluid Design**: A modern interface with smooth scroll animations and a highly intuitive mobile menu.
-- **Interactive Menu**: A clean, categorized carousel where users can explore the full culinary offering and dish ingredients.
-- **Immersive Gallery**: A custom full-screen lightbox to showcase the resort's beautiful spaces.
-- **Frictionless Bookings**: Call-to-action buttons directly integrated with WhatsApp for instant reservations.
-- **Exact Location**: An embedded Google Map so guests can find us easily.
-
-### 🛠️ How it's built
-I focused on performance and accessibility, keeping the stack clean and fast:
-- **Frontend**: Semantic HTML5, modern CSS3 (Variables, Flexbox, Grid), and modular Vanilla JavaScript (ES6+).
-- **Backend & Deployment**: A lightweight Node.js & Express server for a clean local development environment, automatically deployed and hosted on Vercel for top-tier performance.
-
-### 📁 Project Structure
-```text
-Product(Web)/
-│
-├── index.html            # Homepage (Home)
-├── package.json          # Node.js dependency and script configuration
-├── styles/               # CSS stylesheets organized by module
-│   ├── home.css
-│   ├── gallery.css
-│   ├── offers.css
-│   └── popup.css
-│
-├── scripts/              # JavaScript application logic files
-│   ├── main.js           # Main entry point (modular initializer)
-│   └── src/              # Specific Javascript modules
-│       ├── MobileMenu.js # Responsive menu logic
-│       ├── Gallery.js    # Gallery and Lightbox logic
-│       └── OffersPage.js # Food carousel and ingredients modal logic
-│
-├── src/                  # Additional views
-│   ├── gallery/
-│   │   └── gallery.html  # Photo Gallery page
-│   └── offers/
-│       └── offers.html   # Menu & Offers page
-│
-└── server/               # Node.js / Express local server
-    ├── local-server.js   # Main Express server file
-    └── router/           # Application routing
+```bash
+npm install
+npm run dev
 ```
 
-### 💻 Run it locally
-Want to test the code on your machine? It's easy:
-1. **Install dependencies**:
-   ```bash
-   npm install
-   ```
-2. **Start the server**:
-   ```bash
-   npm run dev
-   ```
-3. **Open in your browser**:
-   [http://localhost:3000](http://localhost:3000)
+Abre [http://localhost:3000](http://localhost:3000).
+
+El cliente y la API usan el mismo puerto. Por defecto el catálogo se sirve
+desde el JSON original incluido en el servidor, con sus 30 productos.
+
+## Configurar MongoDB
+
+1. Copia `.env.example` a `.env`.
+2. Configura `MONGODB_URI` con tu instancia local o remota de MongoDB.
+3. Importa los productos iniciales con `npm run seed`.
+4. Ejecuta `npm run dev`.
+
+La importación conserva los productos existentes con el mismo identificador.
+Cuando se configura MongoDB, la API consulta la colección de productos.
+
+## Producción
+
+```bash
+npm run build
+npm start
+```
+
+Express sirve el cliente compilado y la API REST. Las rutas
+`/`, `/offers` y `/gallery` admiten acceso directo y recarga.
+La API del catálogo está disponible en `GET /api/products`.
+
+## English
+
+Los Pinos Resort & Camping's website is built with React, Vite, Express,
+Node.js and MongoDB. Run `npm install` and `npm run dev` to start it at
+`http://localhost:3000`. To use MongoDB, configure `MONGODB_URI` in
+`.env` and run `npm run seed`. Use `npm run build` and `npm start`
+for production.

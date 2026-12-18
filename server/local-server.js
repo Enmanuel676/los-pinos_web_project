@@ -1,40 +1,42 @@
 const express = require("express");
-const path = require("path");
-const app = express();
+const http = require("node:http");
+const path = require("node:path");
+const { existsSync } = require("node:fs");
+const app = require("./app");
+const connectDatabase = require("./config/database");
 
 const PORT = process.env.PORT || 3000;
+const clientPath = path.join(__dirname, "../client");
 
-app.use(express.json());
-app.use(express.urlencoded({ extended: true }));
+async function start() {
+    await connectDatabase();
+    const server = http.createServer(app);
 
-// 1. Servir archivos estáticos (CSS, JS, imágenes, etc.)
-app.use(express.static(path.join(__dirname, '..')));
+    if (process.argv.includes("--dev")) {
+        const { createServer } = await import("vite");
+        const vite = await createServer({
+            root: clientPath,
+            server: { middlewareMode: true, ws: { server } },
+        });
+        app.use(vite.middlewares);
+    } else {
+        const dist = path.join(clientPath, "dist");
+        if (!existsSync(path.join(dist, "index.html"))) {
+            throw new Error("Ejecuta npm run build antes de iniciar el servidor.");
+        }
+        app.use(express.static(dist));
+        app.get("/{*path}", (req, res) => {
+            if (!req.accepts("html") || path.extname(req.path) && !req.path.endsWith(".html")) {
+                return res.sendStatus(404);
+            }
+            res.sendFile(path.join(dist, "index.html"));
+        });
+    }
 
-// 2. Definir rutas limpias para servir los archivos HTML correctos
-app.get('/', (req, res) => {
-    res.sendFile(path.join(__dirname, '../index.html'));
+    server.listen(PORT, () => console.log(`Los Pinos: http://localhost:${PORT}`));
+}
+
+start().catch(error => {
+    console.error(error);
+    process.exitCode = 1;
 });
-
-app.get('/home', (req, res) => {
-    res.sendFile(path.join(__dirname, '../index.html'));
-});
-
-app.get('/offers', (req, res) => {
-    res.sendFile(path.join(__dirname, '../src/offers/offers.html'));
-});
-
-app.get('/gallery', (req, res) => {
-    res.sendFile(path.join(__dirname, '../src/gallery/gallery.html'));
-});
-
-// 3. Manejo de error 404 para cualquier otra ruta no definida
-app.use((req, res) => {
-    res.status(404).send('Página no encontrada (Cannot GET)');
-});
-
-app.listen(PORT, () => {
-    console.log(`Server is running on port ${PORT}`);
-});
-
-
-

@@ -1,0 +1,272 @@
+[
+  {
+    "slug": "chuleta_cerdo",
+    "category": "criolla",
+    "image": "/images/offers/criolla/chuleta_cerdo.webp",
+    "alt": "Chuleta de Cerdo",
+    "name": "Chuleta de Cerdo",
+    "price": 12.0,
+    "ingredients": "Chuleta de cerdo asada al carbón, marinada con mojo criollo, acompañada de vianda y vegetales."
+  },
+  {
+    "slug": "bistec_grille",
+    "category": "criolla",
+    "image": "/images/offers/criolla/bistec_grille.webp",
+    "alt": "Bistec Grille de Cerdo",
+    "name": "Bistec Grillé",
+    "price": 13.0,
+    "ingredients": "Jugoso bistec de cerdo a la plancha con cebollas, cocinado a la perfección con sabor cubano."
+  },
+  {
+    "slug": "fricase_cerdo",
+    "category": "criolla",
+    "image": "/images/offers/criolla/fricase_cerdo.webp",
+    "alt": "Fricasé de Cerdo",
+    "name": "Fricasé de Cerdo",
+    "price": 11.5,
+    "ingredients": "Guiso tradicional de cerdo en rica salsa de tomate con papas, especias y aceitunas."
+  },
+  {
+    "slug": "racion_arroz_moro",
+    "category": "criolla",
+    "image": "/images/offers/criolla/racion_arroz_moro.webp",
+    "alt": "Ración de Arroz Moro",
+    "name": "Ración Arroz Moro",
+    "price": 4.0,
+    "ingredients": "Clásico congrí cubano de arroz con frijoles negros y especias tradicionales."
+  },
+  {
+    "slug": "racion_arroz_blanco",
+    "category": "criolla",
+    "image": "/images/offers/criolla/racion_arroz_blanco.webp",
+    "alt": "Ración de Arroz Blanco",
+    "name": "Ración Arroz Blanco",
+    "price": 3.0,
+    "ingredients": "Porción generosa de arroz blanco cocinado suelto y a la perfección."
+  },
+  {
+    "slug": "comida_criolla_cubana_1782769121035",
+    "category": "criolla",
+    "image": "/images/offers/criolla/comida_criolla_cubana_1782769121035.webp",
+    "alt": "Arroz Congri con Cerdo Asado",
+    "name": "Congrí y Cerdo Asado",
+    "price": 12.0,
+    "ingredients": "Arroz congrí tradicional, cerdo asado jugoso, viandas hervidas, ensalada de estación."
+  },
+  {
+    "slug": "masas_de_cerdo_1782769360704",
+    "category": "criolla",
+    "image": "/images/offers/criolla/masas_de_cerdo_1782769360704.webp",
+    "alt": "Masas de Cerdo Fritas",
+    "name": "Masas de Cerdo Fritas",
+    "price": 14.0,
+    "ingredients": "Masas de cerdo fritas, tostones, mojo criollo, arroz blanco y frijoles negros."
+  },
+  {
+    "slug": "ropa_vieja_1782769348309",
+    "category": "criolla",
+    "image": "/images/offers/criolla/ropa_vieja_1782769348309.webp",
+    "alt": "Ropa Vieja",
+    "name": "Ropa Vieja",
+    "price": 15.0,
+    "ingredients": "Carne de res deshebrada en salsa de tomate criolla, pimientos, arroz y plátano maduro frito."
+  },
+  {
+    "slug": "pizza_carbonara",
+    "category": "italiana",
+    "image": "/images/offers/italiana/pizza_carbonara.webp",
+    "alt": "Pizza Carbonara",
+    "name": "Pizza Carbonara",
+    "price": 16.0,
+    "ingredients": "Salsa blanca, tocineta, huevo, queso mozzarella y un toque de pimienta negra."
+  },
+  {
+    "slug": "pizza_jamon",
+    "category": "italiana",
+    "image": "/images/offers/italiana/pizza_jamon.webp",
+    "alt": "Pizza de Jamón",
+    "name": "Pizza de Jamón",
+    "price": 13.5,
+    "ingredients": "Salsa de tomate, queso mozzarella y abundantes lascas de jamón."
+  },
+  {
+    "slug": "pizza_chorizo",
+    "category": "italiana",
+    "image": "/images/offers/italiana/pizza_chorizo.webp",
+    "alt": "Pizza de Chorizo",
+    "name": "Pizza de Chorizo",
+    "price": 14.5,
+    "ingredients": "Salsa de tomate, queso mozzarella y rodajas de chorizo picante."
+  },
+  {
+    "slug": "pizza_hawaiana",
+    "category": "italiana",
+    "image": "/images/offers/italiana/pizza_hawaiana.webp",
+    "alt": "Pizza Hawaiana",
+    "name": "Pizza Hawaiana",
+    "price": 15.0,
+    "ingredients": "Salsa de tomate, queso mozzarella, jamón y trozos de piña agridulce."
+  },
+  {
+    "slug": "pizza_4_estaciones",
+    "category": "italiana",
+    "image": "/images/offers/italiana/pizza_4_estaciones.webp",
+    "alt": "Pizza 4 Estaciones",
+    "name": "Pizza 4 Estaciones",
+    "price": 17.0,
+    "ingredients": "Dividida en 4 partes con alcachofas, champiñones, jamón y aceitunas."
+  },
+  {
+    "slug": "pizza_doble_queso",
+    "category": "italiana",
+    "image": "/images/offers/italiana/pizza_doble_queso.webp",
+    "alt": "Pizza Doble Queso",
+    "name": "Pizza Doble Queso",
+    "price": 16.5,
+    "ingredients": "Salsa de tomate, extra queso mozzarella derretido y queso cheddar."
+  },
+  {
+    "slug": "espagueti_jamon_queso",
+    "category": "italiana",
+    "image": "/images/offers/italiana/espagueti_jamon_queso.webp",
+    "alt": "Espagueti de Jamón y Queso",
+    "name": "Espaguetis Jamón y Queso",
+    "price": 8.0,
+    "ingredients": "Pasta fresca con salsa cremosa, jamón en cuadritos y abundante queso fundido."
+  },
+  {
+    "slug": "espaguetis_chorizo",
+    "category": "italiana",
+    "image": "/images/offers/italiana/espaguetis_chorizo.webp",
+    "alt": "Espaguetis de Chorizo",
+    "name": "Espaguetis con Chorizo",
+    "price": 9.0,
+    "ingredients": "Pasta fresca con salsa de tomate napolitana y rodajas de chorizo criollo."
+  },
+  {
+    "slug": "espaguetis_parmesano",
+    "category": "italiana",
+    "image": "/images/offers/italiana/espaguetis_parmesano.webp",
+    "alt": "Espaguetis Parmesano",
+    "name": "Espaguetis Parmesano",
+    "price": 10.0,
+    "ingredients": "Pasta fresca cubierta con generoso queso parmesano rallado y finas hierbas."
+  },
+  {
+    "slug": "hamburguesa-clasica",
+    "category": "hamburguesas",
+    "image": "/images/offers/hamburguesas/hamburguesa-clasica.webp",
+    "alt": "Hamburguesa Clásica",
+    "name": "Hamburguesa Clásica",
+    "price": 8.5,
+    "ingredients": "Carne de res jugosa, queso cheddar, lechuga fresca, tomate, cebolla, pan artesanal y papas fritas."
+  },
+  {
+    "slug": "hamburguesa-especial",
+    "category": "hamburguesas",
+    "image": "/images/offers/hamburguesas/hamburguesa-especial.webp",
+    "alt": "Hamburguesa Especial",
+    "name": "Hamburguesa Especial",
+    "price": 12.5,
+    "ingredients": "Doble carne de res, tocino, queso derretido, cebolla caramelizada, salsa de la casa, pan artesanal y papas fritas."
+  },
+  {
+    "slug": "hamburguesa-jamonyqueso",
+    "category": "hamburguesas",
+    "image": "/images/offers/hamburguesas/hamburguesa-jamonyqueso.webp",
+    "alt": "Hamburguesa Clásica con Queso",
+    "name": "Hamburguesa con Jamón y Queso",
+    "price": 9.5,
+    "ingredients": "Carne de res, doble queso cheddar, vegetales frescos y salsa especial."
+  },
+  {
+    "slug": "hamburguesa-acaballo",
+    "category": "hamburguesas",
+    "image": "/images/offers/hamburguesas/hamburguesa-acaballo.webp",
+    "alt": "Hamburguesa a Caballo",
+    "name": "Hamburguesa a Caballo",
+    "price": 10.0,
+    "ingredients": "Carne de res, queso, huevo frito a la perfección, vegetales frescos y papas fritas."
+  },
+  {
+    "slug": "hamburguesa-alpollo",
+    "category": "hamburguesas",
+    "image": "/images/offers/hamburguesas/hamburguesa-alpollo.webp",
+    "alt": "Hamburguesa al Pollo",
+    "name": "Hamburguesa al Pollo",
+    "price": 11.0,
+    "ingredients": "Muslo de pollo, lechuga fresca, tomate, mayonesa especial de la casa, pan artesanal y papas fritas."
+  },
+  {
+    "slug": "mojito_1782769474728",
+    "category": "bebidas",
+    "image": "/images/offers/bebidas/mojito_1782769474728.webp",
+    "alt": "Mojito Cubano",
+    "name": "Mojito Cubano",
+    "price": 5.0,
+    "ingredients": "Ron blanco, hierbabuena fresca, azúcar, jugo de limón, agua con gas y hielo."
+  },
+  {
+    "slug": "cerveza_cristal_1782769624469",
+    "category": "bebidas",
+    "image": "/images/offers/bebidas/cerveza_cristal_1782769624469.webp",
+    "alt": "Cervezas Importadas",
+    "name": "Cerveza Importada",
+    "price": 3.5,
+    "ingredients": "Variedad de cervezas importadas bien frías en lata o botella (Heineken, Corona, Stella, etc)."
+  },
+  {
+    "slug": "refresco_lata",
+    "category": "bebidas",
+    "image": "/images/offers/bebidas/refresco_lata.webp",
+    "alt": "Refrescos en Lata",
+    "name": "Refresco Lata",
+    "price": 2.0,
+    "ingredients": "Surtido de refrescos importados en lata (Cola, Naranja, Limón)."
+  },
+  {
+    "slug": "jugo_pina_1782769638128",
+    "category": "bebidas",
+    "image": "/images/offers/bebidas/jugo_pina_1782769638128.webp",
+    "alt": "Jugos Importados",
+    "name": "Jugo de Cajita",
+    "price": 2.5,
+    "ingredients": "Jugos importados de sabores tropicales (Mango, Guayaba, Manzana)."
+  },
+  {
+    "slug": "margarita",
+    "category": "bebidas",
+    "image": "/images/offers/bebidas/margarita.webp",
+    "alt": "Margarita",
+    "name": "Margarita",
+    "price": 6.0,
+    "ingredients": "Tequila, triple sec, y jugo de limón fresco servido en copa con borde de sal."
+  },
+  {
+    "slug": "cubalibre",
+    "category": "bebidas",
+    "image": "/images/offers/bebidas/cubalibre.webp",
+    "alt": "Cuba Libre",
+    "name": "Cuba Libre",
+    "price": 5.0,
+    "ingredients": "Ron blanco cubano, refresco de cola, hielo y unas gotas de limón."
+  },
+  {
+    "slug": "cubata",
+    "category": "bebidas",
+    "image": "/images/offers/bebidas/cubata.webp",
+    "alt": "Cubata",
+    "name": "Cubata",
+    "price": 5.5,
+    "ingredients": "Ron oscuro añejo, refresco de cola, hielo y rodaja de limón."
+  },
+  {
+    "slug": "martini",
+    "category": "bebidas",
+    "image": "/images/offers/bebidas/martini.webp",
+    "alt": "Martini",
+    "name": "Martini",
+    "price": 7.0,
+    "ingredients": "Ginebra y vermut seco, servido muy frío en copa elegante con aceitunas."
+  }
+]

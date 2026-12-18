@@ -2,19 +2,25 @@
   "name": "los-pinos_web_project",
   "version": "1.1.0",
   "description": "",
-  "main": "index.js",
+  "main": "server/app.js",
   "scripts": {
-    "start": "node server/local-server.js",
-    "dev": "node server/local-server.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "node --env-file-if-exists=.env server/local-server.js --dev",
+    "build": "vite build client",
+    "start": "node --env-file-if-exists=.env server/local-server.js",
+    "seed": "node --env-file-if-exists=.env server/data/seed.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "cors": "^2.8.6",
     "express": "^5.2.1",
-    "node": "^26.3.0"
+    "mongoose": "^8.24.15",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8"
+  },
+  "devDependencies": {
+    "vite": "^8.4.4"
   }
 }

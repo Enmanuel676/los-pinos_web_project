@@ -147,7 +147,7 @@
     position: relative;
 }
 
-.close-modal {
+.ingredients-modal .close-modal {
     position: absolute;
     top: 1rem;
     right: 1rem;
@@ -159,7 +159,7 @@
     transition: color 0.3s ease;
 }
 
-.close-modal:hover {
+.ingredients-modal .close-modal:hover {
     color: var(--primary-color);
 }
 
