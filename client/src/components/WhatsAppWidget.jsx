@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { LiquidGlass } from "./LiquidGlass";
 
 const contacts = [
     { name: "Cuba", phone: "+53 5095 5934", number: "5350955934" },
@@ -31,7 +32,17 @@ export default function WhatsAppWidget() {
 
     return (
         <div ref={widget} className={`wa-widget ${open ? "is-open" : ""}`}>
-            <div className="wa-widget__panel" id="wa-panel" aria-hidden={!open} inert={!open}>
+            <LiquidGlass
+                className="wa-widget__panel"
+                id="wa-panel"
+                aria-hidden={!open}
+                inert={!open}
+                tone="dark"
+                tint={0.65}
+                blur={12}
+                distortion={25}
+                radius={22}
+            >
                 <span className="wa-widget__title">¿Hablamos?</span>
                 <p className="wa-widget__subtitle">Escríbenos por WhatsApp y te respondemos enseguida.</p>
                 {contacts.map(({ name, phone, number }) => (
@@ -44,7 +55,7 @@ export default function WhatsAppWidget() {
                         <i className="bx bx-chevron-right wa-widget__arrow" aria-hidden="true" />
                     </a>
                 ))}
-            </div>
+            </LiquidGlass>
             <button ref={button} className="wa-widget__btn" type="button" aria-expanded={open} aria-controls="wa-panel" aria-label="Contactar por WhatsApp" onClick={() => setOpen(!open)}>
                 <span className="wa-widget__pulse" />
                 <i className="bx bxl-whatsapp wa-widget__icon wa-widget__icon--wa" aria-hidden="true" />
